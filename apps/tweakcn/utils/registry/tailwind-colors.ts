@@ -2,6 +2,53 @@ import { ValidTailwindShade } from "@/types";
 
 // Complete Tailwind CSS color palette
 export const TAILWIND_PALETTE = {
+  brand: {
+    "Arising Blue": "oklch(0.3303 0.0686 255.81)", // #1C3658 (Arising Blue)
+    "Inspiring Blue": "oklch(0.8189 0.0570 255.91)", // #ACC6E9 (Inspiring Blue)
+    "Dreaming Purple": "oklch(0.4365 0.1503 297.56)", // #5D3898 (Dreaming Purple)
+    "Fragrance Violet": "oklch(0.7428 0.1100 301.54)", // #B89BE6 (Fragrance Violet)
+    "Potential Black": "oklch(0.0000 0.000 0.00)", // #000000
+    "Twinkling White": "oklch(1.0000 0 0.00)", // #FFFFFF
+  },
+  "brand-purple": {
+    50: "oklch(0.9275 0.0419 302.24)", // #ECE1FF
+    100: "oklch(0.9047 0.0560 302.32)",
+    200: "oklch(0.8590 0.0841 302.47)", // #dbc4ff
+    300: "oklch(0.8009 0.0970 302.00)",
+    400: "oklch(0.7428 0.1100 301.54)", // #B89BE6 (Fragrance Violet)
+    500: "oklch(0.6785 0.1481 300.06)",
+    600: "oklch(0.6142 0.1862 298.57)", // #9564e3
+    700: "oklch(0.5712 0.1784 298.20)",
+    800: "oklch(0.5281 0.1705 297.84)", // #794ebf
+    900: "oklch(0.4670 0.1570 297.65)",
+    950: "oklch(0.4365 0.1503 297.56)", // #5D3898 (Dreaming Purple)
+  },
+  "brand-blue": {
+    50: "oklch(0.9440 0.0166 259.42)", // #E6EDF8
+    100: "oklch(0.9023 0.0301 258.25)",
+    200: "oklch(0.8189 0.0570 255.91)", // #ACC6E9 (Inspiring Blue)
+    300: "oklch(0.7869 0.0660 255.75)",
+    400: "oklch(0.7548 0.0751 255.59)", // #90B2DF
+    500: "oklch(0.6771 0.0806 255.66)",
+    600: "oklch(0.5993 0.0862 255.73)", // #5D82B3
+    700: "oklch(0.5131 0.0820 255.80)",
+    800: "oklch(0.4270 0.0779 255.87)", // #315079
+    900: "oklch(0.3625 0.0717 255.83)",
+    950: "oklch(0.3303 0.0686 255.81)", // #1C3658 (Arising Blue)
+  },
+  "brand-black": {
+    50: "oklch(1.0000 0 0.00)",
+    100: "oklch(0.9658 0 0)",
+    200: "oklch(0.8975 0 0)", // #dddddd
+    300: "oklch(0.7870 0 0)",
+    400: "oklch(0.6764 0.000 0.00)", // #979797
+    500: "oklch(0.6003 0 0)",
+    600: "oklch(0.5243 0 0)", // #6a6a6a
+    700: "oklch(0.4460 0 0)",
+    800: "oklch(0.3677 0 0)", // #3f3f3f
+    900: "oklch(0.2451 0 0)",
+    950: "oklch(0.0000 0.000 0.00)",
+  },
   red: {
     50: "oklch(0.971 0.013 17.38)",
     100: "oklch(0.936 0.032 17.717)",

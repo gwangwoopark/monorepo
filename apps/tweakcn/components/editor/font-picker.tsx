@@ -84,10 +84,36 @@ export function FontPicker({
     }
   }, [open, fontQuery.data]);
 
+  const pretendad: FontInfo = {
+    family: "Pretendard Variable",
+    category: "sans-serif",
+    variants: [
+      "100",
+      "200",
+      "300",
+      "regular",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900",
+      "100italic",
+      "200italic",
+      "300italic",
+      "italic",
+      "500italic",
+      "600italic",
+      "700italic",
+      "800italic",
+      "900italic",
+    ],
+    variable: false,
+  };
+
   // Flatten all pages into a single array
   const allFonts = useMemo(() => {
     if (!fontQuery.data) return [];
-    return fontQuery.data.pages.flatMap((page) => page.fonts);
+    return [pretendad, ...fontQuery.data.pages.flatMap((page) => page.fonts)];
   }, [fontQuery.data]);
 
   // Intersection Observer ref callback for infinite scroll

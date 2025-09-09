@@ -37,6 +37,8 @@ export function buildFontCssUrl(family: string, weights: string[] = ["400"]): st
   return `https://fonts.googleapis.com/css2?family=${encodedFamily}:wght@${weightsParam}&display=swap`;
 }
 
+const PRETENDARD_CSS_URL = "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css";
+
 // Simple font loading using native browser APIs
 // Just use a <link> tag - seems to be the recommended approach
 export function loadGoogleFont(family: string, weights: string[] = ["400", "700"]): void {
@@ -49,6 +51,11 @@ export function loadGoogleFont(family: string, weights: string[] = ["400", "700"
 
   const link = document.createElement("link");
   link.rel = "stylesheet";
+  if (!family || family === "Pretendard") {
+    link.href = PRETENDARD_CSS_URL;
+    document.head.appendChild(link);
+    return;
+  }
   link.href = href;
   document.head.appendChild(link);
 }

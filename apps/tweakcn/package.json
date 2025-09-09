@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "db:generate": "drizzle-kit generate --config ./drizzle.config.ts",
+    "db:migrate": "drizzle-kit migrate --config ./drizzle.config.ts",
     "dev": "next dev --turbopack",
     "build": "npm run generate-theme-registry && next build --turbopack",
     "start": "next start",

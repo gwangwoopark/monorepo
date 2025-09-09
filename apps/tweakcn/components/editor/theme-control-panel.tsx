@@ -359,6 +359,32 @@ const ThemeControlPanel = ({
 
               <ControlSection title="Font Family" expanded className="p-3">
                 <div className="mb-4">
+                  <Label htmlFor="font-primary" className="font-primary mb-1.5 block text-xs">
+                    Primary
+                  </Label>
+                  <FontPicker
+                    className="font-primary pointer-events-none cursor-not-allowed"
+                    value={"Poppins"}
+                    category="sans-serif"
+                    placeholder="Choose a sans-serif font..."
+                    onSelect={() => {}}
+                  />
+                </div>
+
+                <div className="mb-4">
+                  <Label htmlFor="font-secondary" className="font-secondary mb-1.5 block text-xs">
+                    Secondary
+                  </Label>
+                  <FontPicker
+                    className="font-secondary cursor-not-allowed pointer-events-none"
+                    value={"Pretendard Variable"}
+                    category="sans-serif"
+                    placeholder="Choose a sans-serif font..."
+                    onSelect={() => {}}
+                  />
+                </div>
+
+                <div className="mb-4">
                   <Label htmlFor="font-sans" className="mb-1.5 block text-xs">
                     Sans-Serif Font
                   </Label>
